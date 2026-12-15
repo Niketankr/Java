@@ -298,6 +298,7 @@ Java code learned during learning DSA in java
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Niketankr/Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Niketankr/Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Niketankr/Java/tree/master/0268-missing-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/Niketankr/Java/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Niketankr/Java/tree/master/0704-binary-search) |
 | [1539-kth-missing-positive-number](https://github.com/Niketankr/Java/tree/master/1539-kth-missing-positive-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Niketankr/Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -470,4 +471,8 @@ Java code learned during learning DSA in java
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Niketankr/Java/tree/master/0042-trapping-rain-water) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Niketankr/Java/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
