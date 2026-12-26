@@ -201,6 +201,7 @@ Java code learned during learning DSA in java
 | [0268-missing-number](https://github.com/Niketankr/Java/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Niketankr/Java/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Niketankr/Java/tree/master/0560-subarray-sum-equals-k) |
+| [0658-find-k-closest-elements](https://github.com/Niketankr/Java/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Niketankr/Java/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/Niketankr/Java/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Niketankr/Java/tree/master/0706-design-hashmap) |
@@ -239,6 +240,7 @@ Java code learned during learning DSA in java
 | [0189-rotate-array](https://github.com/Niketankr/Java/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Niketankr/Java/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Niketankr/Java/tree/master/0567-permutation-in-string) |
+| [0658-find-k-closest-elements](https://github.com/Niketankr/Java/tree/master/0658-find-k-closest-elements) |
 | [0881-boats-to-save-people](https://github.com/Niketankr/Java/tree/master/0881-boats-to-save-people) |
 | [1768-merge-strings-alternately](https://github.com/Niketankr/Java/tree/master/1768-merge-strings-alternately) |
 ## Sorting
@@ -255,6 +257,7 @@ Java code learned during learning DSA in java
 | [0229-majority-element-ii](https://github.com/Niketankr/Java/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Niketankr/Java/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Niketankr/Java/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/Niketankr/Java/tree/master/0658-find-k-closest-elements) |
 | [0881-boats-to-save-people](https://github.com/Niketankr/Java/tree/master/0881-boats-to-save-people) |
 ## Dynamic Programming
 |  |
@@ -299,6 +302,7 @@ Java code learned during learning DSA in java
 | [0209-minimum-size-subarray-sum](https://github.com/Niketankr/Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Niketankr/Java/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/Niketankr/Java/tree/master/0374-guess-number-higher-or-lower) |
+| [0658-find-k-closest-elements](https://github.com/Niketankr/Java/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Niketankr/Java/tree/master/0704-binary-search) |
 | [1539-kth-missing-positive-number](https://github.com/Niketankr/Java/tree/master/1539-kth-missing-positive-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Niketankr/Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -353,6 +357,7 @@ Java code learned during learning DSA in java
 | [0219-contains-duplicate-ii](https://github.com/Niketankr/Java/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Niketankr/Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Niketankr/Java/tree/master/0567-permutation-in-string) |
+| [0658-find-k-closest-elements](https://github.com/Niketankr/Java/tree/master/0658-find-k-closest-elements) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Niketankr/Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Niketankr/Java/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Simulation
@@ -443,6 +448,7 @@ Java code learned during learning DSA in java
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Niketankr/Java/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/Niketankr/Java/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/Niketankr/Java/tree/master/0658-find-k-closest-elements) |
 ## Bucket Sort
 |  |
 | ------- |
