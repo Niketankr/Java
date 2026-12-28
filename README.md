@@ -102,6 +102,7 @@ Java code learned during learning DSA in java
 | [0147-insertion-sort-list](https://github.com/Niketankr/Java/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Niketankr/Java/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Niketankr/Java/tree/master/0160-intersection-of-two-linked-lists) |
+| [0206-reverse-linked-list](https://github.com/Niketankr/Java/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/Niketankr/Java/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Niketankr/Java/tree/master/0706-design-hashmap) |
 ## Math
@@ -135,6 +136,7 @@ Java code learned during learning DSA in java
 | [0002-add-two-numbers](https://github.com/Niketankr/Java/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/Niketankr/Java/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/Niketankr/Java/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/Niketankr/Java/tree/master/0206-reverse-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Niketankr/Java/tree/master/3483-unique-3-digit-even-numbers) |
 ## Hash Table
 |  |
